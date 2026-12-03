@@ -1,6 +1,7 @@
 // 已填入您的 Google Apps Script Web App 部署 URL
 const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbxYLpKNLpg_Keau68B-xMg-kZSfm_Z4luO-PcyzWjM0hhhuotfe2KPRHOjD7GVKLq9w/exec';
 
+// 1. 單字資料庫 (包含所有單字)
 const wordBank = [
   { eng: "theory", ch: "學說；理論(n.)" },
   { eng: "theoretical", ch: "理論上的(adj.)" },
@@ -43,6 +44,7 @@ const wordBank = [
   { eng: "aside from", ch: "除了……之外" },
   { eng: "best of all", ch: "最棒地" }
 ];
+
 
 let currentQueue = [];
 let activeEng = [null, null, null, null, null];
